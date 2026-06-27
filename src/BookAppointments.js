@@ -11,9 +11,10 @@ import {
   DialogContent,
   DialogActions,
 } from "@mui/material";
+
 import axios from "axios";
 
-const BookAppointments = () => {
+  const BookAppointments = () => {
   const [formData, setFormData] = useState({
     patientName: "",
     email: "",

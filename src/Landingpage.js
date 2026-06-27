@@ -6,12 +6,14 @@ import {
   Button,
   Container,
   Box,
+
 } from "@mui/material";
 
 const LandingPage = () => {
   return (
     <>
       {/* Navbar Start */}
+
       <AppBar position="static" sx={{ background: "rgb(16, 20, 255)" }}>
         <Toolbar>
           <img
@@ -30,6 +32,7 @@ const LandingPage = () => {
       </AppBar>
 
       {/* Section1 Start*/}
+      
       <Container sx={{ backgroundColor: "aliceblue", marginTop: "50px" }}>
         <Box
           display="flex"

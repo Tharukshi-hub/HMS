@@ -6,12 +6,13 @@ import {
   Checkbox,
   FormControlLabel,
   Box,
+
 } from "@mui/material";
+
 import { useNavigate } from "react-router-dom";
 
-const Login = () => {
+  const Login = () => {
   const navigate = useNavigate();
-
   const handleAdminLogin = () => {
     navigate("/Dashboard");
   };

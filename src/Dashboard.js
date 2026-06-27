@@ -43,6 +43,7 @@ function MessagingDashboard() {
     ];
 
     // Initialize array for 12 months with zero values
+
     const monthlyData = Array(12).fill(null).map((_, i) => ({
       name: months[i],
       Registered: 0,
@@ -50,6 +51,7 @@ function MessagingDashboard() {
     }));
 
     // Count registrations per month
+
     patients.forEach((patient) => {
       if (!patient.createdAt) return;
       const monthIndex = new Date(patient.createdAt).getMonth();
@@ -57,6 +59,7 @@ function MessagingDashboard() {
     });
 
     // Sum billing income per month
+    
     billing.forEach((bill) => {
       if (!bill.billingDate || !bill.amount) return;
       const monthIndex = new Date(bill.billingDate).getMonth();

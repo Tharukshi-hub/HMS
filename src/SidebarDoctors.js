@@ -26,12 +26,14 @@ const SidebarDoctors = () => {
       path: "/MyAppointments",
       icon: <EventNoteIcon />,
     },
+
     { text: "My Patients", path: "/MyPatients", icon: <PeopleIcon /> },
     {
       text: "Notifications",
       path: "/Notifications",
       icon: <NotificationsIcon />,
     },
+
     { text: "My Profile", path: "/MyProfile", icon: <AccountCircleIcon /> },
   ];
 
@@ -49,6 +51,7 @@ const SidebarDoctors = () => {
       }}
     >
       {/* Logo and Title */}
+      
       <img
         src="/landingPageIcon2.png"
         alt="Logo"

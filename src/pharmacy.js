@@ -13,7 +13,9 @@ import {
   Paper,
   Box,
   IconButton,
+  
 } from "@mui/material";
+
 import { Edit, Delete } from "@mui/icons-material";
 import Sidebar from "./Sidebar";
 
@@ -167,3 +169,10 @@ function Pharmacy() {
 }
 
 export default Pharmacy;
+
+
+
+
+
+
+
